@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large / downloaded data (re-create with the scripts)
+data/external/*.csv
+*.pkl
+*.joblib
+
+# Optional foundation-model outputs
+reports/foundation_predictions.csv
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
