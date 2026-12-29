@@ -2,7 +2,7 @@
 
 Forecasts **next month's average rice price** (₹/quintal) for each APMC market and rice variety in Karnataka, with an **80% likely range**, honest backtested accuracy and a Streamlit app.
 
-> **Version 2.** This is a rebuild of our original team project. The first version reported R² = 1.000, but that number came from data leakage (explained [below](#why-the-original-100-accuracy-was-wrong)). Version 2 fixes the evaluation, makes the model a real forecaster, and adds the methods recommended in recent research.
+> **Version 2.** This is a rebuild of our original college team project (Moksha L S, Kavya Arunkumar, Kusuma L A). The first version reported R² = 1.000, but that number came from data leakage (explained [below](#why-the-original-100-accuracy-was-wrong)). Version 2 fixes the evaluation, makes the model a real forecaster, and adds the methods recommended in recent research.
 
 ![Backtest forecasts](reports/figures/example_forecasts.png)
 
@@ -157,13 +157,13 @@ If you export prices from Agmarknet **with the `Arrivals (Tonnes)` column**, rep
 
 ## Team
 
-Original version (v1) built as a team project by:
+Version 1 was built as a college team project by:
 
-- **Kusuma L A**: [kusumalingaraju](https://github.com/kusumalingaraju)
-- **Moksha**: [mokshalakkur24](https://github.com/mokshalakkur24)
-- **Team member 3**: *(add name and GitHub link)*
+- **Moksha L S**: [mokshalakkur24](https://github.com/mokshalakkur24)
+- **Kavya Arunkumar**: [kavyaarunkumar006](https://github.com/kavyaarunkumar006)
+- **Kusuma L A**
 
-**Version 2** (evaluation fix, forecasting pipeline, research-based models, new app, tests) by Moksha.
+**Version 2** (fixed evaluation, real forecasting pipeline, research-based models, new app and tests) was rebuilt by **Moksha L S**.
 
 Data: [Agmarknet](https://agmarknet.gov.in) (Government of India) · Weather: [Open-Meteo](https://open-meteo.com) (CC BY 4.0).
 Forecasts are estimates, not financial advice.
