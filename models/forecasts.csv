@@ -1,0 +1,60 @@
+series_id,district,market,variety,last_price,months_since_obs,forecast_month,forecast,lower,upper,change_pct
+Mysuru | Mysore (Bandipalya) | Basumathi,Mysuru,Mysore (Bandipalya),Basumathi,8832.25,0,2025-11,8417.84,7077.18,10012.47,-4.69
+Kolar | Chickkaballapura | Broken Rice,Kolar,Chickkaballapura,Broken Rice,5072.0,0,2025-11,4783.58,4021.73,5689.76,-5.69
+Kalaburagi | Kalburgi | Broken Rice,Kalaburagi,Kalburgi,Broken Rice,3686.36,0,2025-11,3591.85,3019.8,4272.27,-2.56
+Haveri | Haveri | Broken Rice,Haveri,Haveri,Broken Rice,3850.0,2,2025-11,3587.16,3015.85,4266.69,-6.83
+Kolar | Chintamani | Broken Rice,Kolar,Chintamani,Broken Rice,2925.0,1,2025-11,3018.66,2537.9,3590.5,3.2
+Mysuru | Nanjangud | Broken Rice,Mysuru,Nanjangud,Broken Rice,2700.0,1,2025-11,2767.24,2326.52,3291.45,2.49
+Mandya | Srirangapattana | Broken Rice,Mandya,Srirangapattana,Broken Rice,3150.0,0,2025-11,2745.24,2308.02,3265.28,-12.85
+Mysuru | Mysore (Bandipalya) | Broken Rice,Mysuru,Mysore (Bandipalya),Broken Rice,2300.0,0,2025-11,2405.25,2022.18,2860.88,4.58
+Mandya | K.R. Pet | Broken Rice,Mandya,K.R. Pet,Broken Rice,2395.56,1,2025-11,2373.92,1995.84,2823.62,-0.9
+Shivamogga | Bhadravathi | Broken Rice,Shivamogga,Bhadravathi,Broken Rice,2400.0,0,2025-11,2317.41,1948.33,2756.41,-3.44
+Koppal | Gangavathi | Broken Rice,Koppal,Gangavathi,Broken Rice,2276.67,0,2025-11,2290.56,1925.76,2724.47,0.61
+Davanagere | Davangere | Broken Rice,Davanagere,Davangere,Broken Rice,2217.5,1,2025-11,2236.42,1880.24,2660.07,0.85
+Kolar | Bangarpet | Broken Rice,Kolar,Bangarpet,Broken Rice,2100.0,0,2025-11,2186.56,1838.32,2600.77,4.12
+Uttara Kannada | Mundgod | Broken Rice,Uttara Kannada,Mundgod,Broken Rice,2000.0,1,2025-11,2167.07,1821.94,2577.59,8.35
+Kolar | Gowribidanoor | Broken Rice,Kolar,Gowribidanoor,Broken Rice,2200.0,1,2025-11,2151.14,1808.54,2558.64,-2.22
+Mandya | Maddur | Broken Rice,Mandya,Maddur,Broken Rice,1600.0,0,2025-11,1613.53,1356.56,1919.19,0.85
+Dharwad | Kalagategi | CR 1009 (Coarse) Boiled,Dharwad,Kalagategi,CR 1009 (Coarse) Boiled,2900.0,0,2025-11,2870.16,2413.04,3413.86,-1.03
+Kalaburagi | Kalburgi | Coarse,Kalaburagi,Kalburgi,Coarse,4509.09,0,2025-11,4430.99,3725.29,5270.37,-1.73
+Shivamogga | Shimoga(Theertahalli) | Coarse,Shivamogga,Shimoga(Theertahalli),Coarse,4000.0,0,2025-11,3847.19,3234.47,4575.98,-3.82
+Mandya | Malavalli | Coarse,Mandya,Malavalli,Coarse,2600.0,1,2025-11,2693.52,2264.54,3203.76,3.6
+Shivamogga | Shimoga | Coarse,Shivamogga,Shimoga,Coarse,2425.0,0,2025-11,2528.75,2126.01,3007.78,4.28
+Mandya | K.R. Pet | Coarse,Mandya,K.R. Pet,Coarse,2450.0,0,2025-11,2460.16,2068.34,2926.2,0.41
+Haveri | Haveri | Coarse,Haveri,Haveri,Coarse,2350.0,2,2025-11,2333.82,1962.13,2775.93,-0.69
+Kodagu | Somvarpet | Coarse (I.R.20),Kodagu,Somvarpet,Coarse (I.R.20),2700.0,1,2025-11,2789.32,2345.08,3317.71,3.31
+Uttara Kannada | Kumta | Dappa,Uttara Kannada,Kumta,Dappa,2300.0,0,2025-11,2318.5,1949.25,2757.71,0.8
+Kolar | Kolar | Fine,Kolar,Kolar,Fine,6600.0,2,2025-11,6522.04,5483.31,7757.53,-1.18
+Mysuru | Mysore (Bandipalya) | Fine,Mysuru,Mysore (Bandipalya),Fine,7284.5,0,2025-11,6409.91,5389.04,7624.17,-12.01
+Shivamogga | Shimoga | Fine,Shivamogga,Shimoga,Fine,6260.0,1,2025-11,6076.4,5108.65,7227.47,-2.93
+Bengaluru Urban | Ramanagara | Fine,Bengaluru Urban,Ramanagara,Fine,6400.0,0,2025-11,5910.94,4969.54,7030.67,-7.64
+Kalaburagi | Kalburgi | Fine,Kalaburagi,Kalburgi,Fine,5427.27,0,2025-11,5284.47,4442.84,6285.53,-2.63
+Hassan | Channarayapatna | Hassan Dappa,Hassan,Channarayapatna,Hassan Dappa,2500.0,1,2025-11,2525.52,2123.29,3003.94,1.02
+Kolar | Bangarpet | IR 20,Kolar,Bangarpet,IR 20,3000.0,0,2025-11,3124.9,2627.21,3716.86,4.16
+Chikkamagaluru | Koppa | Jaya,Chikkamagaluru,Koppa,Jaya,2800.0,0,2025-11,2621.56,2204.04,3118.18,-6.37
+Dakshina Kannada | Belthangdi | Kachha Basmati,Dakshina Kannada,Belthangdi,Kachha Basmati,4300.0,1,2025-11,4072.68,3424.05,4844.19,-5.29
+Uttara Kannada | Mundgod | Kachha Basmati,Uttara Kannada,Mundgod,Kachha Basmati,2640.0,0,2025-11,2603.41,2188.78,3096.59,-1.39
+Shivamogga | Shimoga | Medium,Shivamogga,Shimoga,Medium,4350.0,1,2025-11,4324.98,3636.17,5144.28,-0.58
+Mysuru | Mysore (Bandipalya) | Medium,Mysuru,Mysore (Bandipalya),Medium,3981.5,0,2025-11,4047.31,3402.72,4814.01,1.65
+Ballari | Hospet | Medium,Ballari,Hospet,Medium,4000.0,0,2025-11,3701.67,3112.13,4402.89,-7.46
+Davanagere | Davangere | Medium,Davanagere,Davangere,Medium,3165.68,1,2025-11,3144.56,2643.74,3740.25,-0.67
+Shivamogga | Bhadravathi | Medium,Shivamogga,Bhadravathi,Medium,2532.5,0,2025-11,2539.41,2134.98,3020.47,0.27
+Mandya | Srirangapattana | Medium,Mandya,Srirangapattana,Medium,2200.0,0,2025-11,2414.29,2029.78,2871.64,9.74
+Mysuru | Nanjangud | Medium,Mysuru,Nanjangud,Medium,2250.0,0,2025-11,2285.34,1921.37,2718.26,1.57
+Tumakuru | Tumkur | Other,Tumakuru,Tumkur,Other,4266.67,0,2025-11,4291.24,3607.8,5104.14,0.58
+Uttara Kannada | Karwar | Other,Uttara Kannada,Karwar,Other,3500.0,1,2025-11,3529.79,2967.63,4198.46,0.85
+Tumakuru | Sira | Other,Tumakuru,Sira,Other,2600.0,2,2025-11,3064.09,2576.09,3644.53,17.85
+Belagavi | Sankeshwar | Other,Belagavi,Sankeshwar,Other,2683.33,1,2025-11,2813.57,2365.47,3346.56,4.85
+Chikkamagaluru | Chikkamagalore | Other,Chikkamagaluru,Chikkamagalore,Other,2800.0,0,2025-11,2756.36,2317.37,3278.51,-1.56
+Koppal | Gangavathi | Other,Koppal,Gangavathi,Other,2723.64,0,2025-11,2719.84,2286.67,3235.08,-0.14
+Mandya | Maddur | Other,Mandya,Maddur,Other,2600.0,0,2025-11,2654.69,2231.89,3157.58,2.1
+Mandya | Pandavapura | Other,Mandya,Pandavapura,Other,2625.0,0,2025-11,2638.59,2218.36,3138.43,0.52
+Hassan | Hassan | Other,Hassan,Hassan,Other,2470.0,0,2025-11,2539.22,2134.81,3020.24,2.8
+Chamarajanagar | Chamaraj Nagar | Other,Chamarajanagar,Chamaraj Nagar,Other,2250.0,0,2025-11,2354.88,1979.83,2800.98,4.66
+Ballari | Bellary | Pusa Basmati Raw (Old),Ballari,Bellary,Pusa Basmati Raw (Old),3820.0,1,2025-11,3673.66,3088.58,4369.57,-3.83
+Koppal | Gangavathi(Karatagi) | Pusa Basmati Raw (Old),Koppal,Gangavathi(Karatagi),Pusa Basmati Raw (Old),2940.0,1,2025-11,3106.57,2611.8,3695.06,5.67
+Kolar | Bangarpet | Sarbati Raw,Kolar,Bangarpet,Sarbati Raw,4000.0,1,2025-11,3849.06,3236.04,4578.2,-3.77
+Kodagu | Somvarpet | Sarbati Raw,Kodagu,Somvarpet,Sarbati Raw,2700.0,0,2025-11,2823.65,2373.94,3358.54,4.58
+Tumakuru | Sira | Sona,Tumakuru,Sira,Sona,6764.0,2,2025-11,6244.56,5250.03,7427.5,-7.68
+Kolar | Chintamani | Sona,Kolar,Chintamani,Sona,6068.33,1,2025-11,5441.98,4575.27,6472.87,-10.32
+Kolar | Malur | Sona,Kolar,Malur,Sona,3900.0,0,2025-11,4277.89,3596.58,5088.27,9.69

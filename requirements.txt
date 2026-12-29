@@ -1,0 +1,22 @@
+# Core
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+xgboost>=2.0
+lightgbm>=4.0
+matplotlib>=3.8
+requests>=2.31
+
+# App (streamlit>=1.48 for the `width=` argument)
+streamlit>=1.48
+altair>=5
+
+# Tests
+pytest>=8
+
+# This project's own code (src/agriforecast), so `python -m agriforecast.train` works anywhere
+-e .
+
+# Optional, only for scripts/foundation_benchmark.py (large download):
+# chronos-forecasting>=2.2
+# torch
