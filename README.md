@@ -2,6 +2,8 @@
 
 Forecasts **next month's average rice price** (₹/quintal) for each APMC market and rice variety in Karnataka, with an **80% likely range**, honest backtested accuracy and a Streamlit app.
 
+**🔗 Live demo:** https://karnataka-rice-forecast.streamlit.app
+
 > **Version 2.** This is a rebuild of our original college team project (Moksha L S, Kavya Arunkumar, Kusuma L A). The first version reported R² = 1.000, but that number came from data leakage (explained [below](#why-the-original-100-accuracy-was-wrong)). Version 2 fixes the evaluation, makes the model a real forecaster, and adds the methods recommended in recent research.
 
 ![Backtest forecasts](reports/figures/example_forecasts.png)
